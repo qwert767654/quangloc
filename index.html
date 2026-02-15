@@ -3,43 +3,58 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>QUANGLOC | Galaxy Edition</title>
-
+<titl></titl></title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-
-<!-- Icon CDN -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-
 </head>
 <body>
 
-<canvas id="bg"></canvas>
+<div id="boot-screen">
+  <div id="boot-text"></div>
+</div>
 
-<!-- Giờ -->
-<div class="clock" id="clock"></div>
+<div class="background-grid"></div>
 
-<!-- Profile -->
-<div class="profile-card" id="card">
+<div class="layout">
 
-    <img class="avatar"
-    src="https://i.pinimg.com/736x/0c/1e/68/0c1e68c8d46dae6a08c6561be7b44b0e.jpg">
+  <!-- LEFT PANEL -->
+  <div class="panel">
+    <h2>THỐNG KÊ HỆ THỐNG</h2>
 
-    <div class="info">
-        <h1 class="wave-text">QUANGLOC</h1>
-        <p>Galaxy Hacker • Abyss Level</p>
-
-        <div class="social">
-            <a href="#"><i class="fab fa-facebook"></i></a>
-            <a href="#"><i class="fab fa-discord"></i></a>
-            <a href="#"><i class="fab fa-tiktok"></i></a>
-        </div>
-
-        <audio id="music" autoplay loop></audio>
-
+    <div class="stat">
+      CPU
+      <div class="bar"><div id="cpu"></div></div>
     </div>
+
+    <div class="stat">
+      RAM
+      <div class="bar"><div id="ram"></div></div>
+    </div>
+
+    <div class="stat">
+      UPLINK
+      <div class="bar"><div id="net"></div></div>
+    </div>
+
+  </div>
+
+  <!-- CENTER CARD -->
+  <div class="center-card" id="tilt-card">
+    <img class="avatar" src="https://i.pinimg.com/736x/0c/1e/68/0c1e68c8d46dae6a08c6561be7b44b0e.jpg">
+    <h1 id="main-name">QUANGLOC</h1>
+    <div id="clock"></div>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="panel">
+    <h2>ĐIỀU KHIỂN</h2>
+    <p>TRẠNG THÁI: ĐANG HOẠT ĐỘNG</p>
+    <p>TẦN SỐ: 11.1kHz</p>
+    <p>BITRATE: 206kbps</p>
+  </div>
+
 </div>
 
 <script src="script.js"></script>
-
 </body>
 </html>
